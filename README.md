@@ -1,4 +1,9 @@
 # DSC 808 Sales Performance Dashboard
+
+Dashboard URL: https://dsc808-sales-dashboard-8wwhmjkiqugcxtvdbprmfw.streamlit.app/
+
+Repository URL: [Paste your GitHub repository URL here]
+
 ## Project Overview
 
 Built an interactive Streamlit dashboard using Pandas and Plotly to explore sales revenue and units sold by region and product category.
