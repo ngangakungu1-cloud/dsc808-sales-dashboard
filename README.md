@@ -2,7 +2,7 @@
 
 Dashboard URL: https://dsc808-sales-dashboard-8wwhmjkiqugcxtvdbprmfw.streamlit.app/
 
-Repository URL: [Paste your GitHub repository URL here]
+Repository URL: https://github.com/ngangakungu1-cloud/dsc808-sales-dashboard/tree/main
 
 ## Project Overview
 
