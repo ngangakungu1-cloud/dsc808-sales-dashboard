@@ -2,7 +2,7 @@
 
 Dashboard URL: [Paste your live deployed Streamlit URL here]
 
-Repository URL: [Paste your GitHub repository URL here]
+Repository URL: (https://github.com/ngangakungu1-cloud/dsc808-sales-dashboard/tree/main)
 
 ## Project Overview
 
